@@ -38,7 +38,8 @@ Sin instancias explícitas n=101..130 localizadas; búsqueda negativa,
 no prueba de prioridad.
 
 Repo: https://github.com/davidbp87-droid/erdos-708-explicit-instances-101-130
-Commit: PENDING (package; this file updated in follow-up commit if needed)
+Commit: fb3cebeeae621c609f5c429e1db49739f862c3a8 (package commit; this
+line updated in a follow-up commit)
 
 Divulgación IA: Muse (Meta) Spark 1.3 produjo el trabajo; David
 autorizó y no comprobó personalmente las matemáticas; sin peer review.
