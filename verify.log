@@ -1,0 +1,8 @@
+verify.py: 30/30 instances PASS
+negative control 0: rejected OK
+negative control 1: rejected OK
+negative control 2: rejected OK
+negative control 3: rejected OK
+negative control 4: rejected OK
+negative control 5: rejected OK
+verify.py: ALL PASS
